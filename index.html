@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Floral - Arreglos que Cuentan Historias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        .flower-accent { color: #e11d48; }
+        .bg-soft-pink { background-color: #fff5f7; }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold serif tracking-tight">AURA <span class="flower-accent">FLORAL</span></div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-rose-600 transition">Inicio</a>
+                <a href="#colecciones" class="hover:text-rose-600 transition">Colecciones</a>
+                <a href="#nosotros" class="hover:text-rose-600 transition">Nosotros</a>
+                <a href="#contacto" class="hover:text-rose-600 transition">Contacto</a>
+            </div>
+            <button class="bg-rose-600 text-white px-6 py-2 rounded-full text-sm font-semibold hover:bg-rose-700 transition shadow-lg shadow-rose-200">
+                Pedir Ahora
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="h-screen flex items-center justify-center text-center text-white hero-gradient px-6">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl mb-6 leading-tight">Arreglos que transforman momentos en <span class="italic">recuerdos</span></h1>
+            <p class="text-lg md:text-xl mb-10 font-light opacity-90">Diseños florales exclusivos creados a mano con flores frescas de temporada para expresar lo que las palabras no pueden.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#colecciones" class="bg-white text-rose-600 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition">Ver Colecciones</a>
+                <a href="#" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition">Personalizar Ramo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características Rápidas -->
+    <section class="py-12 bg-rose-50 border-y border-rose-100">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <span class="text-rose-600 text-3xl mb-2 block">🚚</span>
+                <h4 class="font-semibold uppercase text-xs tracking-widest">Entrega el mismo día</h4>
+                <p class="text-sm text-gray-500">Pedidos antes de las 12:00 PM</p>
+            </div>
+            <div>
+                <span class="text-rose-600 text-3xl mb-2 block">🌿</span>
+                <h4 class="font-semibold uppercase text-xs tracking-widest">Flores 100% Frescas</h4>
+                <p class="text-sm text-gray-500">Seleccionadas cada mañana</p>
+            </div>
+            <div>
+                <span class="text-rose-600 text-3xl mb-2 block">💝</span>
+                <h4 class="font-semibold uppercase text-xs tracking-widest">Diseño Personalizado</h4>
+                <p class="text-sm text-gray-500">Cada arreglo es único</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colecciones -->
+    <section id="colecciones" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl mb-4">Nuestras Colecciones</h2>
+            <div class="w-24 h-1 bg-rose-200 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <!-- Producto 1 -->
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden rounded-2xl mb-4">
+                    <img src="https://floreriasb.com.pe/wp-content/uploads/2024/04/ramo24rosasrojas.jpg" alt="Arreglo Romántico" class="w-full h-96 object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-4 right-4 bg-white px-4 py-2 rounded-lg font-bold shadow-md">
+                        $45.00
+                    </div>
+                </div>
+                <h3 class="text-2xl mb-2">Pasión en Rojo</h3>
+                <p class="text-gray-500 text-sm mb-4">Rosas rojas premium acompañadas de follaje silvestre y una base de cristal artesanal.</p>
+                <button class="text-rose-600 font-bold border-b-2 border-rose-200 hover:border-rose-600 transition">Comprar Ahora</button>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden rounded-2xl mb-4">
+                    <img src="https://floreriaalitasdepapel.com.pe/wp-content/uploads/2023/10/ramo-rosas-y-gerberas.jpg" alt="Arreglo Primavera" class="w-full h-96 object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-4 right-4 bg-white px-4 py-2 rounded-lg font-bold shadow-md">
+                        $38.00
+                    </div>
+                </div>
+                <h3 class="text-2xl mb-2">Amanecer Pastel</h3>
+                <p class="text-gray-500 text-sm mb-4">Mezcla vibrante de tulipanes, lirios y margaritas en tonos suaves de primavera.</p>
+                <button class="text-rose-600 font-bold border-b-2 border-rose-200 hover:border-rose-600 transition">Comprar Ahora</button>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden rounded-2xl mb-4">
+                    <img src="https://floreriamanzur.com/wp-content/uploads/2023/08/ramo-gerbera-grande-4-812x974.png" alt="Arreglo Elegante" class="w-full h-96 object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-4 right-4 bg-white px-4 py-2 rounded-lg font-bold shadow-md">
+                        $52.00
+                    </div>
+                </div>
+                <h3 class="text-2xl mb-2">Elegancia Blanca</h3>
+                <p class="text-gray-500 text-sm mb-4">Composición minimalista de orquídeas y peonías blancas para momentos solemnes.</p>
+                <button class="text-rose-600 font-bold border-b-2 border-rose-200 hover:border-rose-600 transition">Comprar Ahora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Imagen de Lujo -->
+    <section class="bg-gray-900 py-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-white">
+                <span class="text-rose-400 font-semibold tracking-widest uppercase text-xs mb-4 block">Personalización Total</span>
+                <h2 class="text-4xl md:text-5xl mb-6">Creamos el ramo perfecto para ti</h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">¿Tienes una idea específica? Nuestros maestros floristas trabajan contigo para seleccionar cada tallo y color, asegurando que el mensaje llegue tal como lo imaginas.</p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center"><span class="text-rose-500 mr-3">✓</span> Selección de flores exóticas</li>
+                    <li class="flex items-center"><span class="text-rose-500 mr-3">✓</span> Tarjetas caligrafiadas a mano</li>
+                    <li class="flex items-center"><span class="text-rose-500 mr-3">✓</span> Envoltura premium ecológica</li>
+                </ul>
+                <button class="bg-rose-600 hover:bg-rose-700 px-10 py-4 rounded-full font-bold transition">Consultar WhatsApp</button>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="absolute inset-0 bg-rose-600/20 rounded-3xl -rotate-3 scale-105"></div>
+                <img src="https://images.unsplash.com/photo-1523694553227-ec114af984c0?auto=format&fit=crop&q=80&w=800" alt="Florista trabajando" class="relative rounded-3xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="py-24 bg-soft-pink">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl mb-12 italic serif">"La atención al detalle es increíble. El ramo llegó fresco y mucho más hermoso que en las fotos. Se nota el amor en cada flor."</h2>
+            <div class="flex flex-col items-center">
+                <div class="w-16 h-16 bg-gray-200 rounded-full mb-4 overflow-hidden">
+                    <img src="https://i.pravatar.cc/150?u=maria" alt="Cliente">
+                </div>
+                <p class="font-bold">María Fernández</p>
+                <p class="text-sm text-gray-500">Cliente desde 2022</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suscripción -->
+    <section class="py-20 border-t border-gray-100">
+        <div class="max-w-xl mx-auto px-6 text-center">
+            <h3 class="text-3xl mb-4">¿Quieres recibir consejos de cuidado?</h3>
+            <p class="text-gray-500 mb-8">Únete a nuestro club floral y recibe un 10% de descuento en tu primera compra.</p>
+            <form class="flex flex-col sm:flex-row gap-2">
+                <input type="email" placeholder="Tu correo electrónico" class="flex-grow px-6 py-4 rounded-full border border-gray-200 focus:outline-none focus:border-rose-400">
+                <button type="submit" class="bg-rose-600 text-white px-8 py-4 rounded-full font-bold hover:bg-rose-700 transition">Suscribirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-white py-12 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-1">
+                    <div class="text-2xl font-bold serif tracking-tight mb-4">AURA <span class="flower-accent">FLORAL</span></div>
+                    <p class="text-sm text-gray-500">Artesanía floral en cada pétalo. Enviamos emociones a domicilio.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4 uppercase text-xs tracking-widest">Servicios</h5>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><a href="#" class="hover:text-rose-600">Bodas y Eventos</a></li>
+                        <li><a href="#" class="hover:text-rose-600">Suscripción Floral</a></li>
+                        <li><a href="#" class="hover:text-rose-600">Arreglos Fúnebres</a></li>
+                        <li><a href="#" class="hover:text-rose-600">Talleres</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4 uppercase text-xs tracking-widest">Soporte</h5>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><a href="#" class="hover:text-rose-600">Envíos y Entregas</a></li>
+                        <li><a href="#" class="hover:text-rose-600">Preguntas Frecuentes</a></li>
+                        <li><a href="#" class="hover:text-rose-600">Políticas de Devolución</a></li>
+                        <li><a href="#" class="hover:text-rose-600">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4 uppercase text-xs tracking-widest">Síguenos</h5>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-rose-600 text-xl">Instagram</a>
+                        <a href="#" class="text-gray-400 hover:text-rose-600 text-xl">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-50 text-center text-xs text-gray-400">
+                &copy; 2024 Aura Floral. Todos los derechos reservados. Diseñado con ❤️ para momentos especiales.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de Chat (WhatsApp) -->
+    <a href="#" class="fixed bottom-8 right-8 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93a7.898 7.898 0 0 0-2.327-5.607zM7.994 14.52a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+</body>
+</html>
